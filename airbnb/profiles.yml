@@ -1,0 +1,13 @@
+airbnb:
+  outputs:
+    dev:
+      type: snowflake
+      account: QROSNQT-KZ53534
+      user: dbt
+      role: TRANSFORM
+      private_key_path: 'C:\Users\matte\GitHub Projects\dbt-exam-preparation\rsa_key.p8'
+      database: AIRBNB
+      schema: DEV
+      threads: 1
+      warehouse: COMPUTE_WH
+  target: dev
